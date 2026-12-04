@@ -10,6 +10,6 @@
   "license": "MIT",
   "dependencies": {
     "express": "^4.19.2",
-    "ws": "^8.12.0"
+    "ws": "^8.23.0"
   }
 }
