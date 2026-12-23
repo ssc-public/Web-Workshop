@@ -3,4 +3,4 @@ Django==5.2.16
 django-cors-headers==4.9.0
 djangorestframework==3.17.2
 gunicorn==23.0.0
-sqlparse==0.6.0
+sqlparse==0.6.1
